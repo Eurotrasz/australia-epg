@@ -183,9 +183,6 @@
 <channel id="7plus.7two">
     <display-name>7two</display-name>
   </channel>
-<channel id="7plus.australian_supercross">
-    <display-name>Australian Supercross</display-name>
-  </channel>
 <channel id="7plus.7flix">
     <display-name>7flix</display-name>
   </channel>
@@ -272,6 +269,9 @@
   </channel>
 <channel id="7plus.mighty_machines">
     <display-name>Mighty Machines</display-name>
+  </channel>
+<channel id="7plus.medical_and_rescue">
+    <display-name>Medical And Rescue</display-name>
   </channel>
 <channel id="7plus.the_real_housewives_vault">
     <display-name>The Real Housewives VAULT</display-name>
@@ -6584,626 +6584,629 @@
       <value>PG</value>
     </rating>
   </programme>
-<programme start="20261128190000 +0800" stop="20261128193000 +0800" channel="7plus.seven">
-    <title>Norwegian Cruise Line Special</title>
+<programme start="20261129190000 +0800" stop="20261129204000 +0800" channel="7plus.seven">
+    <title>My Kitchen Rules</title>
   </programme>
-<programme start="20261128193000 +0800" stop="20261128220000 +0800" channel="7plus.seven">
-    <title>Jumanji: Welcome To The Jungle</title>
+<programme start="20261129193045 +0800" stop="20261129203045 +0800" channel="7plus.seven">
+    <title>7NEWS Spotlight</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128223045 +0800" channel="7plus.seven">
-    <title>Robin Hood: Prince Of Thieves</title>
+<programme start="20261129193045 +0800" stop="20261129203045 +0800" channel="7plus.seven">
+    <title>The Speedboat Killer</title>
   </programme>
-<programme start="20261129010000 +0800" stop="20261129070000 +0800" channel="7plus.seven">
-    <title>Robin Hood: Prince Of Thieves</title>
+<programme start="20261129224000 +0800" stop="20261130044000 +0800" channel="7plus.seven">
+    <title>The Speedboat Killer</title>
   </programme>
-<programme start="20261128183000 +0800" stop="20261128193000 +0800" channel="7plus.7mate">
-    <title>Pawn Stars</title>
+<programme start="20261129190000 +0800" stop="20261129193000 +0800" channel="7plus.7mate">
+    <title>Border Security - Australia&apos;s Front Line</title>
   </programme>
-<programme start="20261128193000 +0800" stop="20261128214500 +0800" channel="7plus.7mate">
-    <title>Predator</title>
+<programme start="20261129193000 +0800" stop="20261129200000 +0800" channel="7plus.7mate">
+    <title>Border Security - Australia&apos;s Front Line</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128212545 +0800" channel="7plus.7mate">
-    <title>Anaconda</title>
+<programme start="20261129193045 +0800" stop="20261129200045 +0800" channel="7plus.7mate">
+    <title>Border Security - Australia&apos;s Front Line</title>
   </programme>
-<programme start="20261128234000 +0800" stop="20261129054000 +0800" channel="7plus.7mate">
-    <title>Anaconda</title>
+<programme start="20261129203000 +0800" stop="20261130023000 +0800" channel="7plus.7mate">
+    <title>Border Security - Australia&apos;s Front Line</title>
   </programme>
-<programme start="20261128183037 +0800" stop="20261128193056 +0800" channel="7plus.7bravo">
+<programme start="20261129183037 +0800" stop="20261129193058 +0800" channel="7plus.7bravo">
     <title>Shark Tank</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128203036 +0800" channel="7plus.7bravo">
+<programme start="20261129193045 +0800" stop="20261129203001 +0800" channel="7plus.7bravo">
     <title>Dr Pimple Popper</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128213832 +0800" channel="7plus.7bravo">
-    <title>Neighbors 2: Sorority Rising</title>
+<programme start="20261129193045 +0800" stop="20261129220350 +0800" channel="7plus.7bravo">
+    <title>Patch Adams</title>
   </programme>
-<programme start="20261128223834 +0800" stop="20261129043834 +0800" channel="7plus.7bravo">
-    <title>Neighbors 2: Sorority Rising</title>
+<programme start="20261129230319 +0800" stop="20261130050319 +0800" channel="7plus.7bravo">
+    <title>Patch Adams</title>
   </programme>
-<programme start="20261128183000 +0800" stop="20261128193000 +0800" channel="7plus.7two">
-    <title>Bondi Vet</title>
+<programme start="20261129184000 +0800" stop="20261129194000 +0800" channel="7plus.7two">
+    <title>Escape To The Country</title>
   </programme>
-<programme start="20261128193000 +0800" stop="20261128203000 +0800" channel="7plus.7two">
-    <title>The Yorkshire Vet</title>
+<programme start="20261129193045 +0800" stop="20261129202045 +0800" channel="7plus.7two">
+    <title>The Vicar Of Dibley Christmas 2020: Dibley in Lockdown</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128203045 +0800" channel="7plus.7two">
-    <title>Escape To The Chateau</title>
+<programme start="20261129193045 +0800" stop="20261129213045 +0800" channel="7plus.7two">
+    <title>Vera</title>
   </programme>
-<programme start="20261128213000 +0800" stop="20261129033000 +0800" channel="7plus.7two">
-    <title>Escape To The Chateau</title>
+<programme start="20261129223000 +0800" stop="20261130043000 +0800" channel="7plus.7two">
+    <title>Vera</title>
   </programme>
-<programme start="20261128145000 +0800" stop="20261128200000 +0800" channel="7plus.australian_supercross">
-    <title>Motorsport: Newcastle Australian Supercross Championship</title>
+<programme start="20261129183000 +0800" stop="20261129193000 +0800" channel="7plus.7flix">
+    <title>Dogs Behaving (Very) Badly</title>
   </programme>
-<programme start="20261128200000 +0800" stop="20261129020000 +0800" channel="7plus.australian_supercross">
-    <title>Motorsport: Newcastle Australian Supercross Championship</title>
+<programme start="20261129193000 +0800" stop="20261129203000 +0800" channel="7plus.7flix">
+    <title>Law &amp; Order</title>
   </programme>
-<programme start="20261128174000 +0800" stop="20261128193000 +0800" channel="7plus.7flix">
-    <title>Goosebumps 2: Haunted Halloween</title>
+<programme start="20261129193045 +0800" stop="20261129203045 +0800" channel="7plus.7flix">
+    <title>Law &amp; Order: Criminal Intent</title>
   </programme>
-<programme start="20261128193000 +0800" stop="20261128214500 +0800" channel="7plus.7flix">
-    <title>The Break-Up</title>
+<programme start="20261129213000 +0800" stop="20261130033000 +0800" channel="7plus.7flix">
+    <title>Law &amp; Order: Criminal Intent</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128214545 +0800" channel="7plus.7flix">
-    <title>Old</title>
-  </programme>
-<programme start="20261129000000 +0800" stop="20261129060000 +0800" channel="7plus.7flix">
-    <title>Old</title>
-  </programme>
-<programme start="20261128190000 +0800" stop="20261128200000 +0800" channel="7plus.racing_com">
+<programme start="20261129190000 +0800" stop="20261129200000 +0800" channel="7plus.racing_com">
     <title>Racing.com</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128203045 +0800" channel="7plus.racing_com">
+<programme start="20261129193045 +0800" stop="20261129203045 +0800" channel="7plus.racing_com">
     <title>Racing.com</title>
   </programme>
-<programme start="20261128220000 +0800" stop="20261129040000 +0800" channel="7plus.racing_com">
+<programme start="20261129220000 +0800" stop="20261130040000 +0800" channel="7plus.racing_com">
     <title>Racing.com</title>
   </programme>
-<programme start="20261128182138 +0800" stop="20261128200238 +0800" channel="7plus.the_christmas_collection">
-    <title>A Christmas To Savour</title>
+<programme start="20261129185022 +0800" stop="20261129202622 +0800" channel="7plus.the_christmas_collection">
+    <title>A Royal Christmas Match</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128210844 +0800" channel="7plus.the_christmas_collection">
-    <title>Destination Christmas</title>
+<programme start="20261129193045 +0800" stop="20261129210845 +0800" channel="7plus.the_christmas_collection">
+    <title>Royally Yours, This Christmas</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128210944 +0800" channel="7plus.the_christmas_collection">
-    <title>Forever Christmas</title>
+<programme start="20261129193045 +0800" stop="20261129211145 +0800" channel="7plus.the_christmas_collection">
+    <title>Christmas A La Carte</title>
   </programme>
-<programme start="20261128232000 +0800" stop="20261129052000 +0800" channel="7plus.the_christmas_collection">
-    <title>Forever Christmas</title>
+<programme start="20261129234627 +0800" stop="20261130054627 +0800" channel="7plus.the_christmas_collection">
+    <title>Christmas A La Carte</title>
   </programme>
-<programme start="20261128192526 +0800" stop="20261128201726 +0800" channel="7plus.kitchen_nightmares">
-    <title>Pantaleone&apos;s</title>
+<programme start="20261129183806 +0800" stop="20261129193006 +0800" channel="7plus.kitchen_nightmares">
+    <title>Mangia Mangia - Part 1</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202245 +0800" channel="7plus.kitchen_nightmares">
-    <title>Spanish Pavillion</title>
+<programme start="20261129193045 +0800" stop="20261129202244 +0800" channel="7plus.kitchen_nightmares">
+    <title>Mangia Mangia - Part 2</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202045 +0800" channel="7plus.kitchen_nightmares">
-    <title>Classic American</title>
+<programme start="20261129193045 +0800" stop="20261129202244 +0800" channel="7plus.kitchen_nightmares">
+    <title>Revisited 2</title>
   </programme>
-<programme start="20261128220050 +0800" stop="20261129040050 +0800" channel="7plus.kitchen_nightmares">
-    <title>Classic American</title>
+<programme start="20261129211533 +0800" stop="20261130031533 +0800" channel="7plus.kitchen_nightmares">
+    <title>Revisited 2</title>
   </programme>
-<programme start="20261128191217 +0800" stop="20261128200117 +0800" channel="7plus.air_crash_investigations">
+<programme start="20261129192533 +0800" stop="20261129201633 +0800" channel="7plus.air_crash_investigations">
     <title>Air Crash Investigations</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128201945 +0800" channel="7plus.air_crash_investigations">
+<programme start="20261129193045 +0800" stop="20261129202045 +0800" channel="7plus.air_crash_investigations">
     <title>Air Crash Investigations</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202145 +0800" channel="7plus.air_crash_investigations">
+<programme start="20261129193045 +0800" stop="20261129202745 +0800" channel="7plus.air_crash_investigations">
     <title>Air Crash Investigations</title>
   </programme>
-<programme start="20261128214228 +0800" stop="20261129034228 +0800" channel="7plus.air_crash_investigations">
+<programme start="20261129220512 +0800" stop="20261130040512 +0800" channel="7plus.air_crash_investigations">
     <title>Air Crash Investigations</title>
   </programme>
-<programme start="20261128185226 +0800" stop="20261128194726 +0800" channel="7plus.mythbusters">
-    <title>Breaking Bad Special</title>
+<programme start="20261129183756 +0800" stop="20261129193156 +0800" channel="7plus.mythbusters">
+    <title>Flights of Fantasy</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202544 +0800" channel="7plus.mythbusters">
-    <title>Battle of the Sexes 2</title>
+<programme start="20261129193045 +0800" stop="20261129202445 +0800" channel="7plus.mythbusters">
+    <title>Arrow Machine Gun / Tired vs Tipsy</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202644 +0800" channel="7plus.mythbusters">
-    <title>Deadliest Catch Special</title>
+<programme start="20261129193045 +0800" stop="20261129202445 +0800" channel="7plus.mythbusters">
+    <title>Poop Hits the Fan / Cold Feet</title>
   </programme>
-<programme start="20261128213832 +0800" stop="20261129033832 +0800" channel="7plus.mythbusters">
-    <title>Deadliest Catch Special</title>
+<programme start="20261129212144 +0800" stop="20261130032144 +0800" channel="7plus.mythbusters">
+    <title>Poop Hits the Fan / Cold Feet</title>
   </programme>
-<programme start="20261128184759 +0800" stop="20261128193859 +0800" channel="7plus.the_yorkshire_vet">
-    <title>Season 7 Ep 7</title>
+<programme start="20261129185556 +0800" stop="20261129194756 +0800" channel="7plus.the_yorkshire_vet">
+    <title>Season 9 Ep 9</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202245 +0800" channel="7plus.the_yorkshire_vet">
-    <title>Season 7 Ep 8</title>
+<programme start="20261129193045 +0800" stop="20261129202244 +0800" channel="7plus.the_yorkshire_vet">
+    <title>Season 15 Episode 13</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202144 +0800" channel="7plus.the_yorkshire_vet">
-    <title>Season 7 Ep 9</title>
+<programme start="20261129193045 +0800" stop="20261129202245 +0800" channel="7plus.the_yorkshire_vet">
+    <title>Season 8 Ep 7</title>
   </programme>
-<programme start="20261128212252 +0800" stop="20261129032252 +0800" channel="7plus.the_yorkshire_vet">
-    <title>Season 7 Ep 9</title>
+<programme start="20261129213209 +0800" stop="20261130033209 +0800" channel="7plus.the_yorkshire_vet">
+    <title>Season 8 Ep 7</title>
   </programme>
-<programme start="20261128192328 +0800" stop="20261128201828 +0800" channel="7plus.24_hours_in_aande">
-    <title>Season 3 Episode 3</title>
+<programme start="20261129192650 +0800" stop="20261129202150 +0800" channel="7plus.24_hours_in_aande">
+    <title>Season 3 Episode 6</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202444 +0800" channel="7plus.24_hours_in_aande">
-    <title>Season 4 Episode 1</title>
+<programme start="20261129193045 +0800" stop="20261129202445 +0800" channel="7plus.24_hours_in_aande">
+    <title>Season 4 Episode 4</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202544 +0800" channel="7plus.24_hours_in_aande">
-    <title>Season 4 Episode 2</title>
+<programme start="20261129193045 +0800" stop="20261129202545 +0800" channel="7plus.24_hours_in_aande">
+    <title>Season 4 Episode 5</title>
   </programme>
-<programme start="20261128220844 +0800" stop="20261129040844 +0800" channel="7plus.24_hours_in_aande">
-    <title>Season 4 Episode 2</title>
+<programme start="20261129221229 +0800" stop="20261130041229 +0800" channel="7plus.24_hours_in_aande">
+    <title>Season 4 Episode 5</title>
   </programme>
-<programme start="20261128192258 +0800" stop="20261128194858 +0800" channel="7plus.surveillance_central">
-    <title>Surveillance Oz: Dashcam</title>
+<programme start="20261129185949 +0800" stop="20261129195349 +0800" channel="7plus.surveillance_central">
+    <title>Caught On Dashcam</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128194344 +0800" channel="7plus.surveillance_central">
-    <title>Surveillance Oz: Dashcam</title>
+<programme start="20261129193045 +0800" stop="20261129202345 +0800" channel="7plus.surveillance_central">
+    <title>Caught On Dashcam</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128194544 +0800" channel="7plus.surveillance_central">
-    <title>Surveillance Oz: Dashcam</title>
+<programme start="20261129193045 +0800" stop="20261129202344 +0800" channel="7plus.surveillance_central">
+    <title>Caught On Dashcam</title>
   </programme>
-<programme start="20261128201807 +0800" stop="20261129021807 +0800" channel="7plus.surveillance_central">
-    <title>Surveillance Oz: Dashcam</title>
+<programme start="20261129214021 +0800" stop="20261130034021 +0800" channel="7plus.surveillance_central">
+    <title>Caught On Dashcam</title>
   </programme>
-<programme start="20261128185544 +0800" stop="20261128194544 +0800" channel="7plus.ncis">
-    <title>Shields Up</title>
+<programme start="20261129185520 +0800" stop="20261129194320 +0800" channel="7plus.ncis">
+    <title>Swift, Silent, Deadly</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202044 +0800" channel="7plus.ncis">
-    <title>The Debt</title>
+<programme start="20261129193045 +0800" stop="20261129201945 +0800" channel="7plus.ncis">
+    <title>Slay The Dragon</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128201944 +0800" channel="7plus.ncis">
-    <title>Higher Power</title>
+<programme start="20261129193045 +0800" stop="20261129202144 +0800" channel="7plus.ncis">
+    <title>Iced</title>
   </programme>
-<programme start="20261128212456 +0800" stop="20261129032456 +0800" channel="7plus.ncis">
-    <title>Higher Power</title>
+<programme start="20261129212422 +0800" stop="20261130032422 +0800" channel="7plus.ncis">
+    <title>Iced</title>
   </programme>
-<programme start="20261128192425 +0800" stop="20261128194925 +0800" channel="7plus.blue_light">
+<programme start="20261129191734 +0800" stop="20261129194134 +0800" channel="7plus.blue_light">
     <title>Highway Patrol</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128195644 +0800" channel="7plus.blue_light">
+<programme start="20261129193045 +0800" stop="20261129195645 +0800" channel="7plus.blue_light">
+    <title>The Force - Behind The Line</title>
+  </programme>
+<programme start="20261129193045 +0800" stop="20261129195444 +0800" channel="7plus.blue_light">
     <title>Highway Patrol</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128195644 +0800" channel="7plus.blue_light">
-    <title>The Force - Behind The Line</title>
+<programme start="20261129203320 +0800" stop="20261130023320 +0800" channel="7plus.blue_light">
+    <title>Highway Patrol</title>
   </programme>
-<programme start="20261128204318 +0800" stop="20261129024318 +0800" channel="7plus.blue_light">
-    <title>The Force - Behind The Line</title>
-  </programme>
-<programme start="20261128192550 +0800" stop="20261128195050 +0800" channel="7plus.bondi_rescue">
+<programme start="20261129191232 +0800" stop="20261129193832 +0800" channel="7plus.bondi_rescue">
     <title>Bondi Rescue</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128195645 +0800" channel="7plus.bondi_rescue">
+<programme start="20261129193045 +0800" stop="20261129195644 +0800" channel="7plus.bondi_rescue">
     <title>Bondi Rescue</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128195844 +0800" channel="7plus.bondi_rescue">
+<programme start="20261129193045 +0800" stop="20261129195545 +0800" channel="7plus.bondi_rescue">
     <title>Bondi Rescue</title>
   </programme>
-<programme start="20261128204607 +0800" stop="20261129024607 +0800" channel="7plus.bondi_rescue">
+<programme start="20261129203035 +0800" stop="20261130023035 +0800" channel="7plus.bondi_rescue">
     <title>Bondi Rescue</title>
   </programme>
-<programme start="20261128191233 +0800" stop="20261128193833 +0800" channel="7plus.judge_judy">
+<programme start="20261129192613 +0800" stop="20261129195213 +0800" channel="7plus.judge_judy">
     <title>Judge Judy</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128195644 +0800" channel="7plus.judge_judy">
+<programme start="20261129193045 +0800" stop="20261129195645 +0800" channel="7plus.judge_judy">
     <title>Judge Judy</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128195645 +0800" channel="7plus.judge_judy">
+<programme start="20261129204419 +0800" stop="20261130024419 +0800" channel="7plus.judge_judy">
     <title>Judge Judy</title>
   </programme>
-<programme start="20261128203039 +0800" stop="20261129023039 +0800" channel="7plus.judge_judy">
-    <title>Judge Judy</title>
-  </programme>
-<programme start="20261128192700 +0800" stop="20261128201800 +0800" channel="7plus.outback_truckers">
+<programme start="20261129192727 +0800" stop="20261129201827 +0800" channel="7plus.outback_truckers">
     <title>Outback Truckers</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202144 +0800" channel="7plus.outback_truckers">
+<programme start="20261129193045 +0800" stop="20261129202145 +0800" channel="7plus.outback_truckers">
     <title>Outback Truckers</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128201744 +0800" channel="7plus.outback_truckers">
+<programme start="20261129193045 +0800" stop="20261129201845 +0800" channel="7plus.outback_truckers">
     <title>Outback Truckers</title>
   </programme>
-<programme start="20261128215724 +0800" stop="20261129035724 +0800" channel="7plus.outback_truckers">
+<programme start="20261129215852 +0800" stop="20261130035852 +0800" channel="7plus.outback_truckers">
     <title>Outback Truckers</title>
   </programme>
-<programme start="20261128190708 +0800" stop="20261128195608 +0800" channel="7plus.trucking_hell">
-    <title>Season 8 Episode 16</title>
+<programme start="20261129190909 +0800" stop="20261129195809 +0800" channel="7plus.trucking_hell">
+    <title>Season 8 Episode 20</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128201744 +0800" channel="7plus.trucking_hell">
-    <title>Season 9 Episode 13 - Bridge Strike Chaos</title>
+<programme start="20261129193045 +0800" stop="20261129202345 +0800" channel="7plus.trucking_hell">
+    <title>Season 1 Episode 1</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128201844 +0800" channel="7plus.trucking_hell">
-    <title>Season 9 Episode 14 - After Dark</title>
+<programme start="20261129193045 +0800" stop="20261129202345 +0800" channel="7plus.trucking_hell">
+    <title>Season 1 Episode 2</title>
   </programme>
-<programme start="20261128213223 +0800" stop="20261129033223 +0800" channel="7plus.trucking_hell">
-    <title>Season 9 Episode 14 - After Dark</title>
+<programme start="20261129214534 +0800" stop="20261130034534 +0800" channel="7plus.trucking_hell">
+    <title>Season 1 Episode 2</title>
   </programme>
-<programme start="20261128191421 +0800" stop="20261128200421 +0800" channel="7plus.csi_crime_scene_investigation">
-    <title>CSI: Miami - Collateral Damage</title>
+<programme start="20261129184313 +0800" stop="20261129193313 +0800" channel="7plus.csi_crime_scene_investigation">
+    <title>CSI: New York - Vigilante</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202145 +0800" channel="7plus.csi_crime_scene_investigation">
-    <title>CSI: Miami - Dissolved</title>
+<programme start="20261129193045 +0800" stop="20261129201944 +0800" channel="7plus.csi_crime_scene_investigation">
+    <title>CSI: New York - The Untouchable</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202144 +0800" channel="7plus.csi_crime_scene_investigation">
-    <title>CSI: Miami - Seeing Red</title>
+<programme start="20261129193045 +0800" stop="20261129202145 +0800" channel="7plus.csi_crime_scene_investigation">
+    <title>CSI: New York - Do Or Die</title>
   </programme>
-<programme start="20261128214724 +0800" stop="20261129034724 +0800" channel="7plus.csi_crime_scene_investigation">
-    <title>CSI: Miami - Seeing Red</title>
+<programme start="20261129211426 +0800" stop="20261130031426 +0800" channel="7plus.csi_crime_scene_investigation">
+    <title>CSI: New York - Do Or Die</title>
   </programme>
-<programme start="20261128191147 +0800" stop="20261128195847 +0800" channel="7plus.below_deck_vault">
-    <title>Game Time</title>
+<programme start="20261129190257 +0800" stop="20261129194757 +0800" channel="7plus.below_deck_vault">
+    <title>Yes, We Cairns!</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128201244 +0800" channel="7plus.below_deck_vault">
-    <title>G’Day Mate!</title>
+<programme start="20261129193045 +0800" stop="20261129201745 +0800" channel="7plus.below_deck_vault">
+    <title>Floating Circus</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128201644 +0800" channel="7plus.below_deck_vault">
-    <title>Unchained and Untamed</title>
+<programme start="20261129193045 +0800" stop="20261129201744 +0800" channel="7plus.below_deck_vault">
+    <title>Ice, Ice, Maybe</title>
   </programme>
-<programme start="20261128212732 +0800" stop="20261129032732 +0800" channel="7plus.below_deck_vault">
-    <title>Unchained and Untamed</title>
+<programme start="20261129212232 +0800" stop="20261130032232 +0800" channel="7plus.below_deck_vault">
+    <title>Ice, Ice, Maybe</title>
   </programme>
-<programme start="20261128192407 +0800" stop="20261128195207 +0800" channel="7plus.border_security_australia">
+<programme start="20261129192039 +0800" stop="20261129194839 +0800" channel="7plus.border_security_australia">
     <title>Border Security - Australia&apos;s Front Line</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128195944 +0800" channel="7plus.border_security_australia">
+<programme start="20261129193045 +0800" stop="20261129195844 +0800" channel="7plus.border_security_australia">
     <title>Border Security - Australia&apos;s Front Line</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128195844 +0800" channel="7plus.border_security_australia">
+<programme start="20261129193045 +0800" stop="20261129195845 +0800" channel="7plus.border_security_australia">
     <title>Border Security - Australia&apos;s Front Line</title>
   </programme>
-<programme start="20261128205022 +0800" stop="20261129025022 +0800" channel="7plus.border_security_australia">
+<programme start="20261129204510 +0800" stop="20261130024510 +0800" channel="7plus.border_security_australia">
     <title>Border Security - Australia&apos;s Front Line</title>
   </programme>
-<programme start="20261128190027 +0800" stop="20261128195727 +0800" channel="7plus.on_the_case">
-    <title>On The Case - S2 E3</title>
+<programme start="20261129185810 +0800" stop="20261129195310 +0800" channel="7plus.on_the_case">
+    <title>On The Case - S2 E8</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202444 +0800" channel="7plus.on_the_case">
-    <title>On The Case S8 E3</title>
+<programme start="20261129193045 +0800" stop="20261129201845 +0800" channel="7plus.on_the_case">
+    <title>On The Case S9 E5</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128201844 +0800" channel="7plus.on_the_case">
-    <title>On The Case S9 E1</title>
+<programme start="20261129193045 +0800" stop="20261129202045 +0800" channel="7plus.on_the_case">
+    <title>On The Case S9 E6</title>
   </programme>
-<programme start="20261128213939 +0800" stop="20261129033939 +0800" channel="7plus.on_the_case">
-    <title>On The Case S9 E1</title>
+<programme start="20261129213214 +0800" stop="20261130033214 +0800" channel="7plus.on_the_case">
+    <title>On The Case S9 E6</title>
   </programme>
-<programme start="20261128191043 +0800" stop="20261128200143 +0800" channel="7plus.anglers_paradise">
-    <title>Hook Line And Sinker S10 E02</title>
-  </programme>
-<programme start="20261128193045 +0800" stop="20261128202244 +0800" channel="7plus.anglers_paradise">
+<programme start="20261129183908 +0800" stop="20261129193008 +0800" channel="7plus.anglers_paradise">
     <title>Mark Berg&apos;s Fishing Addiction</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128195644 +0800" channel="7plus.anglers_paradise">
-    <title>Merv Hughes Fishing</title>
+<programme start="20261129193017 +0800" stop="20261129195617 +0800" channel="7plus.anglers_paradise">
+    <title>Hook Line And Sinker</title>
   </programme>
-<programme start="20261128212002 +0800" stop="20261129032002 +0800" channel="7plus.anglers_paradise">
-    <title>Merv Hughes Fishing</title>
+<programme start="20261129193045 +0800" stop="20261129195745 +0800" channel="7plus.anglers_paradise">
+    <title>Al McGlashan&apos;s Fish&apos;n With Mates</title>
   </programme>
-<programme start="20261128181635 +0800" stop="20261128193635 +0800" channel="7plus.better_homes_and_gardens">
+<programme start="20261129202323 +0800" stop="20261130022323 +0800" channel="7plus.anglers_paradise">
+    <title>Al McGlashan&apos;s Fish&apos;n With Mates</title>
+  </programme>
+<programme start="20261129180815 +0800" stop="20261129193015 +0800" channel="7plus.better_homes_and_gardens">
     <title>Better Homes And Gardens</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128204944 +0800" channel="7plus.better_homes_and_gardens">
+<programme start="20261129193038 +0800" stop="20261129205038 +0800" channel="7plus.better_homes_and_gardens">
     <title>Better Homes And Gardens</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128204945 +0800" channel="7plus.better_homes_and_gardens">
+<programme start="20261129193045 +0800" stop="20261129205145 +0800" channel="7plus.better_homes_and_gardens">
     <title>Better Homes And Gardens</title>
   </programme>
-<programme start="20261128221535 +0800" stop="20261129041535 +0800" channel="7plus.better_homes_and_gardens">
+<programme start="20261129221230 +0800" stop="20261130041230 +0800" channel="7plus.better_homes_and_gardens">
     <title>Better Homes And Gardens</title>
   </programme>
-<programme start="20261128184850 +0800" stop="20261128193850 +0800" channel="7plus.true_crime_files">
-    <title>World&apos;s Most Evil Killers</title>
+<programme start="20261129192046 +0800" stop="20261129200546 +0800" channel="7plus.true_crime_files">
+    <title>Jo Frost On Britain&apos;s Killer Kids</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128201845 +0800" channel="7plus.true_crime_files">
-    <title>World&apos;s Most Evil Killers</title>
+<programme start="20261129193045 +0800" stop="20261129202145 +0800" channel="7plus.true_crime_files">
+    <title>World&apos;s Most Dangerous Prisoners</title>
   </programme>
-<programme start="20261128211601 +0800" stop="20261129031601 +0800" channel="7plus.true_crime_files">
-    <title>World&apos;s Most Evil Killers</title>
+<programme start="20261129193045 +0800" stop="20261129202244 +0800" channel="7plus.true_crime_files">
+    <title>World&apos;s Most Dangerous Prisoners</title>
   </programme>
-<programme start="20261128184534 +0800" stop="20261128193734 +0800" channel="7plus.blue_heelers">
-    <title>Blue Heelers S2 Ep23</title>
+<programme start="20261129214951 +0800" stop="20261130034951 +0800" channel="7plus.true_crime_files">
+    <title>World&apos;s Most Dangerous Prisoners</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202144 +0800" channel="7plus.blue_heelers">
-    <title>Blue Heelers S2 Ep24</title>
+<programme start="20261129190732 +0800" stop="20261129195832 +0800" channel="7plus.blue_heelers">
+    <title>Blue Heelers S3 E14</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202244 +0800" channel="7plus.blue_heelers">
-    <title>Blue Heelers S2 Ep25</title>
+<programme start="20261129193045 +0800" stop="20261129202244 +0800" channel="7plus.blue_heelers">
+    <title>Blue Heelers S3 E15</title>
   </programme>
-<programme start="20261128212223 +0800" stop="20261129032223 +0800" channel="7plus.blue_heelers">
-    <title>Blue Heelers S2 Ep25</title>
+<programme start="20261129193045 +0800" stop="20261129202144 +0800" channel="7plus.blue_heelers">
+    <title>Blue Heelers S3 E16</title>
   </programme>
-<programme start="20261128145920 +0800" stop="20261128210320 +0800" channel="7plus.cricket_gold">
+<programme start="20261129214227 +0800" stop="20261130034227 +0800" channel="7plus.blue_heelers">
+    <title>Blue Heelers S3 E16</title>
+  </programme>
+<programme start="20261129190032 +0800" stop="20261130010432 +0800" channel="7plus.cricket_gold">
     <title>1998/99 Ashes - 2nd Test - Extended Highlights</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128213045 +0800" channel="7plus.cricket_gold">
+<programme start="20261129193045 +0800" stop="20261129213045 +0800" channel="7plus.cricket_gold">
     <title>Australia v India - 2nd Test - 1999/00 Border-Ga</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128213045 +0800" channel="7plus.cricket_gold">
+<programme start="20261129193045 +0800" stop="20261129213045 +0800" channel="7plus.cricket_gold">
     <title>Australia v India - 3rd Test - 1999/00 Border-Ga</title>
   </programme>
-<programme start="20261129010349 +0800" stop="20261129070349 +0800" channel="7plus.cricket_gold">
+<programme start="20261130050501 +0800" stop="20261130110501 +0800" channel="7plus.cricket_gold">
     <title>Australia v India - 3rd Test - 1999/00 Border-Ga</title>
   </programme>
-<programme start="20261128190154 +0800" stop="20261128195254 +0800" channel="7plus.ghost_hunters">
-    <title>S02 E09 - Quarantine Station</title>
+<programme start="20261129184208 +0800" stop="20261129193208 +0800" channel="7plus.ghost_hunters">
+    <title>S10 E04 - Over My Dead Body</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202044 +0800" channel="7plus.ghost_hunters">
-    <title>S08 E07 - Frighternity</title>
+<programme start="20261129193045 +0800" stop="20261129202444 +0800" channel="7plus.ghost_hunters">
+    <title>S11 E04 - Children in the Attic</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202044 +0800" channel="7plus.ghost_hunters">
-    <title>S08 E08 - A Ghost of a Marine</title>
+<programme start="20261129193045 +0800" stop="20261129201944 +0800" channel="7plus.ghost_hunters">
+    <title>S3 E4 - Search for the She-Wolf</title>
   </programme>
-<programme start="20261128213408 +0800" stop="20261129033408 +0800" channel="7plus.ghost_hunters">
-    <title>S08 E08 - A Ghost of a Marine</title>
+<programme start="20261129211602 +0800" stop="20261130031602 +0800" channel="7plus.ghost_hunters">
+    <title>S3 E4 - Search for the She-Wolf</title>
   </programme>
-<programme start="20261128190907 +0800" stop="20261128195607 +0800" channel="7plus.botched_vault">
-    <title>Knockers On Heaven&apos;s Door</title>
+<programme start="20261129185731 +0800" stop="20261129194531 +0800" channel="7plus.botched_vault">
+    <title>A Scar Is Born</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128201744 +0800" channel="7plus.botched_vault">
-    <title>Shake What Your Momma Didn&apos;t Give You</title>
+<programme start="20261129193045 +0800" stop="20261129201844 +0800" channel="7plus.botched_vault">
+    <title>Mishaps in Mexico</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128201744 +0800" channel="7plus.botched_vault">
-    <title>Bigger Isn’t Breast</title>
+<programme start="20261129193045 +0800" stop="20261129201844 +0800" channel="7plus.botched_vault">
+    <title>Swine Flu Over the Cuckoo&apos;s Nest</title>
   </programme>
-<programme start="20261128213106 +0800" stop="20261129033106 +0800" channel="7plus.botched_vault">
-    <title>Bigger Isn’t Breast</title>
+<programme start="20261129212216 +0800" stop="20261130032216 +0800" channel="7plus.botched_vault">
+    <title>Swine Flu Over the Cuckoo&apos;s Nest</title>
   </programme>
-<programme start="20261128190551 +0800" stop="20261128195651 +0800" channel="7plus.hells_kitchen">
-    <title>7 Chefs: Part 1</title>
+<programme start="20261129190029 +0800" stop="20261129195129 +0800" channel="7plus.hells_kitchen">
+    <title>15 Chefs Compete</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202145 +0800" channel="7plus.hells_kitchen">
-    <title>7 Chefs: Part 2</title>
+<programme start="20261129193045 +0800" stop="20261129202145 +0800" channel="7plus.hells_kitchen">
+    <title>14 Chefs Compete</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202145 +0800" channel="7plus.hells_kitchen">
-    <title>6 Chefs</title>
+<programme start="20261129193045 +0800" stop="20261129202145 +0800" channel="7plus.hells_kitchen">
+    <title>12 Chefs Compete</title>
   </programme>
-<programme start="20261128213920 +0800" stop="20261129033920 +0800" channel="7plus.hells_kitchen">
-    <title>6 Chefs</title>
+<programme start="20261129213358 +0800" stop="20261130033358 +0800" channel="7plus.hells_kitchen">
+    <title>12 Chefs Compete</title>
   </programme>
-<programme start="20261128185257 +0800" stop="20261128194157 +0800" channel="7plus.antiques_road_trip">
+<programme start="20261129192629 +0800" stop="20261129203329 +0800" channel="7plus.antiques_road_trip">
+    <title>Celebrity Antiques Road Trip</title>
+  </programme>
+<programme start="20261129193045 +0800" stop="20261129202145 +0800" channel="7plus.antiques_road_trip">
     <title>Antiques Road Trip</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128201945 +0800" channel="7plus.antiques_road_trip">
+<programme start="20261129193045 +0800" stop="20261129201945 +0800" channel="7plus.antiques_road_trip">
     <title>Antiques Road Trip</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202145 +0800" channel="7plus.antiques_road_trip">
+<programme start="20261129221359 +0800" stop="20261130041359 +0800" channel="7plus.antiques_road_trip">
     <title>Antiques Road Trip</title>
   </programme>
-<programme start="20261128212327 +0800" stop="20261129032327 +0800" channel="7plus.antiques_road_trip">
-    <title>Antiques Road Trip</title>
+<programme start="20261129184324 +0800" stop="20261129193424 +0800" channel="7plus.mighty_machines">
+    <title>Mighty Ships S10 E6</title>
   </programme>
-<programme start="20261128191858 +0800" stop="20261128200958 +0800" channel="7plus.mighty_machines">
-    <title>Mighty Ships S8 E1</title>
+<programme start="20261129193045 +0800" stop="20261129202345 +0800" channel="7plus.mighty_machines">
+    <title>Mighty Trains</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202144 +0800" channel="7plus.mighty_machines">
-    <title>Mighty Ships S8 E2</title>
+<programme start="20261129193045 +0800" stop="20261129202144 +0800" channel="7plus.mighty_machines">
+    <title>Mighty Ships S1 E1</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202144 +0800" channel="7plus.mighty_machines">
-    <title>Mighty Ships S8 E3</title>
+<programme start="20261129211948 +0800" stop="20261130031948 +0800" channel="7plus.mighty_machines">
+    <title>Mighty Ships S1 E1</title>
   </programme>
-<programme start="20261128215322 +0800" stop="20261129035322 +0800" channel="7plus.mighty_machines">
-    <title>Mighty Ships S8 E3</title>
+<programme start="20261129191746 +0800" stop="20261129193946 +0800" channel="7plus.medical_and_rescue">
+    <title>Medical Emergency</title>
   </programme>
-<programme start="20261128185925 +0800" stop="20261128194625 +0800" channel="7plus.the_real_housewives_vault">
-    <title>Showdown at Villa Rosa</title>
+<programme start="20261129193045 +0800" stop="20261129195445 +0800" channel="7plus.medical_and_rescue">
+    <title>Medical Emergency</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128201744 +0800" channel="7plus.the_real_housewives_vault">
-    <title>A Wolf in Camille&apos;s Clothing</title>
+<programme start="20261129193045 +0800" stop="20261129195444 +0800" channel="7plus.medical_and_rescue">
+    <title>Surf Patrol</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128201744 +0800" channel="7plus.the_real_housewives_vault">
-    <title>Electile Dysfunction</title>
+<programme start="20261129202917 +0800" stop="20261130022917 +0800" channel="7plus.medical_and_rescue">
+    <title>Surf Patrol</title>
   </programme>
-<programme start="20261128212223 +0800" stop="20261129032223 +0800" channel="7plus.the_real_housewives_vault">
-    <title>Electile Dysfunction</title>
+<programme start="20261129191238 +0800" stop="20261129195838 +0800" channel="7plus.the_real_housewives_vault">
+    <title>Pardon Our French</title>
   </programme>
-<programme start="20261128192634 +0800" stop="20261128201834 +0800" channel="7plus.wicked_tuna">
-    <title>Checkmate</title>
+<programme start="20261129193045 +0800" stop="20261129201745 +0800" channel="7plus.the_real_housewives_vault">
+    <title>Be Mine, Galentine</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202245 +0800" channel="7plus.wicked_tuna">
-    <title>Into the Storm</title>
+<programme start="20261129193045 +0800" stop="20261129201745 +0800" channel="7plus.the_real_housewives_vault">
+    <title>The Dopplegang&apos;s All Here</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202245 +0800" channel="7plus.wicked_tuna">
-    <title>Operation T.U.N.A</title>
+<programme start="20261129213312 +0800" stop="20261130033312 +0800" channel="7plus.the_real_housewives_vault">
+    <title>The Dopplegang&apos;s All Here</title>
   </programme>
-<programme start="20261128220318 +0800" stop="20261129040318 +0800" channel="7plus.wicked_tuna">
-    <title>Operation T.U.N.A</title>
+<programme start="20261129185235 +0800" stop="20261129194435 +0800" channel="7plus.wicked_tuna">
+    <title>Tuna Trifecta</title>
   </programme>
-<programme start="20261128191835 +0800" stop="20261128194535 +0800" channel="7plus.home_and_away_classics">
-    <title>(2021) Tragedy - Felicity &amp; Tane Held Captive</title>
+<programme start="20261129193045 +0800" stop="20261129202245 +0800" channel="7plus.wicked_tuna">
+    <title>Knock Out Punch</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128195744 +0800" channel="7plus.home_and_away_classics">
-    <title>(2022) Wedding - Ari &amp; Mia</title>
+<programme start="20261129193045 +0800" stop="20261129202245 +0800" channel="7plus.wicked_tuna">
+    <title>Bait and Switch</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128195844 +0800" channel="7plus.home_and_away_classics">
-    <title>(2022) Death - Ari Parata&apos;s Funeral</title>
+<programme start="20261129212852 +0800" stop="20261130032852 +0800" channel="7plus.wicked_tuna">
+    <title>Bait and Switch</title>
   </programme>
-<programme start="20261128204205 +0800" stop="20261129024205 +0800" channel="7plus.home_and_away_classics">
-    <title>(2022) Death - Ari Parata&apos;s Funeral</title>
+<programme start="20261129192320 +0800" stop="20261129194820 +0800" channel="7plus.home_and_away_classics">
+    <title>(2003) Birth - David Simpson</title>
   </programme>
-<programme start="20261128190452 +0800" stop="20261128195652 +0800" channel="7plus.escape_to_the_country">
-    <title>Powys</title>
+<programme start="20261129193045 +0800" stop="20261129195644 +0800" channel="7plus.home_and_away_classics">
+    <title>(2004) Tragedy - Mine Shaft</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202245 +0800" channel="7plus.escape_to_the_country">
-    <title>Cotswolds</title>
+<programme start="20261129193045 +0800" stop="20261129195645 +0800" channel="7plus.home_and_away_classics">
+    <title>(2003) Wedding - Sally &amp; Flynn</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202445 +0800" channel="7plus.escape_to_the_country">
-    <title>Wiltshire</title>
+<programme start="20261129204040 +0800" stop="20261130024040 +0800" channel="7plus.home_and_away_classics">
+    <title>(2003) Wedding - Sally &amp; Flynn</title>
   </programme>
-<programme start="20261128214403 +0800" stop="20261129034403 +0800" channel="7plus.escape_to_the_country">
-    <title>Wiltshire</title>
+<programme start="20261129191406 +0800" stop="20261129200606 +0800" channel="7plus.escape_to_the_country">
+    <title>Suffolk</title>
   </programme>
-<programme start="20261128192531 +0800" stop="20261128195131 +0800" channel="7plus.hardcore_pawn">
-    <title>Short Staffed</title>
+<programme start="20261129193045 +0800" stop="20261129202245 +0800" channel="7plus.escape_to_the_country">
+    <title>North Yorkshire</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128195544 +0800" channel="7plus.hardcore_pawn">
-    <title>Monster Deals</title>
+<programme start="20261129193045 +0800" stop="20261129202445 +0800" channel="7plus.escape_to_the_country">
+    <title>Hampshire</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128195644 +0800" channel="7plus.hardcore_pawn">
-    <title>S5 E4 - Banned For Life</title>
+<programme start="20261129215327 +0800" stop="20261130035327 +0800" channel="7plus.escape_to_the_country">
+    <title>Hampshire</title>
   </programme>
-<programme start="20261128204342 +0800" stop="20261129024342 +0800" channel="7plus.hardcore_pawn">
-    <title>S5 E4 - Banned For Life</title>
+<programme start="20261129191224 +0800" stop="20261129193724 +0800" channel="7plus.hardcore_pawn">
+    <title>S2 E6 - The Gambler</title>
   </programme>
-<programme start="20261128182916 +0800" stop="20261128211216 +0800" channel="7plus.7afl">
-    <title>Rnd 18: Collingwood v North Melbourn</title>
+<programme start="20261129193045 +0800" stop="20261129195644 +0800" channel="7plus.hardcore_pawn">
+    <title>S2 E7 - Fool&apos;s Gold</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128203244 +0800" channel="7plus.7afl">
-    <title>The Front Bar - 15th July</title>
+<programme start="20261129193045 +0800" stop="20261129195645 +0800" channel="7plus.hardcore_pawn">
+    <title>S3 E7 - Les&apos; Revenge</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128195644 +0800" channel="7plus.7afl">
-    <title>Peter Bol</title>
+<programme start="20261129203028 +0800" stop="20261130023028 +0800" channel="7plus.hardcore_pawn">
+    <title>S3 E7 - Les&apos; Revenge</title>
   </programme>
-<programme start="20261128224037 +0800" stop="20261129044037 +0800" channel="7plus.7afl">
-    <title>Peter Bol</title>
+<programme start="20261129191849 +0800" stop="20261129194449 +0800" channel="7plus.7afl">
+    <title>Aliir Aliir</title>
   </programme>
-<programme start="20261128191606 +0800" stop="20261128194206 +0800" channel="7plus.travel_australia">
-    <title>Creek To Coast</title>
+<programme start="20261129193045 +0800" stop="20261129222145 +0800" channel="7plus.7afl">
+    <title>Collingwood v Brisbane Lions | Round 24</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128195544 +0800" channel="7plus.travel_australia">
-    <title>Caravan &amp; Camping WA S6 E3</title>
+<programme start="20261129193045 +0800" stop="20261129203844 +0800" channel="7plus.7afl">
+    <title>The Front Bar - 26th August</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128195644 +0800" channel="7plus.travel_australia">
+<programme start="20261129234430 +0800" stop="20261130054430 +0800" channel="7plus.7afl">
+    <title>The Front Bar - 26th August</title>
+  </programme>
+<programme start="20261129190921 +0800" stop="20261129193421 +0800" channel="7plus.travel_australia">
+    <title>Sydney Weekender</title>
+  </programme>
+<programme start="20261129193045 +0800" stop="20261129195644 +0800" channel="7plus.travel_australia">
     <title>Weekender</title>
   </programme>
-<programme start="20261128203343 +0800" stop="20261129023343 +0800" channel="7plus.travel_australia">
-    <title>Weekender</title>
+<programme start="20261129193045 +0800" stop="20261129195745 +0800" channel="7plus.travel_australia">
+    <title>Life Off Road S8 E16</title>
   </programme>
-<programme start="20261128190339 +0800" stop="20261128195039 +0800" channel="7plus.million_dollar_listing_vault">
-    <title>Won&apos;t You Be My Neighbor?</title>
+<programme start="20261129202823 +0800" stop="20261130022823 +0800" channel="7plus.travel_australia">
+    <title>Life Off Road S8 E16</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128201844 +0800" channel="7plus.million_dollar_listing_vault">
-    <title>Co-List or No-List</title>
+<programme start="20261129190918 +0800" stop="20261129195618 +0800" channel="7plus.million_dollar_listing_vault">
+    <title>Virtual Insanity</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202844 +0800" channel="7plus.million_dollar_listing_vault">
-    <title>Four Men and a Baby</title>
+<programme start="20261129193045 +0800" stop="20261129201745 +0800" channel="7plus.million_dollar_listing_vault">
+    <title>A Home for Hope</title>
   </programme>
-<programme start="20261128213740 +0800" stop="20261129033740 +0800" channel="7plus.million_dollar_listing_vault">
-    <title>Four Men and a Baby</title>
+<programme start="20261129193045 +0800" stop="20261129201644 +0800" channel="7plus.million_dollar_listing_vault">
+    <title>New Wheels, New Deals</title>
   </programme>
-<programme start="20261128175331 +0800" stop="20261128201031 +0800" channel="7plus.moviesphere">
-    <title>Gods of Egypt</title>
+<programme start="20261129213022 +0800" stop="20261130033022 +0800" channel="7plus.million_dollar_listing_vault">
+    <title>New Wheels, New Deals</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128212545 +0800" channel="7plus.moviesphere">
-    <title>Kickboxer</title>
+<programme start="20261129180652 +0800" stop="20261129195752 +0800" channel="7plus.moviesphere">
+    <title>Leprechaun 4: In Space</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128211745 +0800" channel="7plus.moviesphere">
-    <title>Kickboxer 2: The Road Back</title>
+<programme start="20261129193045 +0800" stop="20261129211645 +0800" channel="7plus.moviesphere">
+    <title>Leprechaun: Back 2 Tha Hood</title>
   </programme>
-<programme start="20261128235355 +0800" stop="20261129055355 +0800" channel="7plus.moviesphere">
-    <title>Kickboxer 2: The Road Back</title>
+<programme start="20261129193045 +0800" stop="20261129210945 +0800" channel="7plus.moviesphere">
+    <title>Leprechaun 2</title>
   </programme>
-<programme start="20261128192627 +0800" stop="20261128201427 +0800" channel="7plus.bondi_vet">
+<programme start="20261129232337 +0800" stop="20261130052337 +0800" channel="7plus.moviesphere">
+    <title>Leprechaun 2</title>
+  </programme>
+<programme start="20261129191414 +0800" stop="20261129200414 +0800" channel="7plus.bondi_vet">
     <title>Bondi Vet</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128201944 +0800" channel="7plus.bondi_vet">
+<programme start="20261129193045 +0800" stop="20261129202144 +0800" channel="7plus.bondi_vet">
     <title>Bondi Vet</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202044 +0800" channel="7plus.bondi_vet">
+<programme start="20261129214711 +0800" stop="20261130034711 +0800" channel="7plus.bondi_vet">
     <title>Bondi Vet</title>
   </programme>
-<programme start="20261128215411 +0800" stop="20261129035411 +0800" channel="7plus.bondi_vet">
-    <title>Bondi Vet</title>
+<programme start="20261129185955 +0800" stop="20261129194955 +0800" channel="7plus.water_rats">
+    <title>Water Rats - S3 E20 - Dead Or Alive</title>
   </programme>
-<programme start="20261128185940 +0800" stop="20261128194840 +0800" channel="7plus.water_rats">
-    <title>Water Rats - S2 E4 - Old Flame</title>
+<programme start="20261129193045 +0800" stop="20261129202044 +0800" channel="7plus.water_rats">
+    <title>Water Rats - S3 E21 - All At Sea</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128201945 +0800" channel="7plus.water_rats">
-    <title>Water Rats - S2 E5 - Bad Blood</title>
+<programme start="20261129193045 +0800" stop="20261129202044 +0800" channel="7plus.water_rats">
+    <title>Water Rats - S3 E22 - Retribution</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128201945 +0800" channel="7plus.water_rats">
-    <title>Water Rats - S2 E6 - Floater</title>
+<programme start="20261129213059 +0800" stop="20261130033059 +0800" channel="7plus.water_rats">
+    <title>Water Rats - S3 E22 - Retribution</title>
   </programme>
-<programme start="20261128212729 +0800" stop="20261129032729 +0800" channel="7plus.water_rats">
-    <title>Water Rats - S2 E6 - Floater</title>
+<programme start="20261129192527 +0800" stop="20261129201727 +0800" channel="7plus.7news_spotlight">
+    <title>Pilot&apos;s Miracle &amp; The Dark Side Of D</title>
   </programme>
-<programme start="20261128184207 +0800" stop="20261128195807 +0800" channel="7plus.7news_spotlight">
-    <title>Who Killed Leanne Holland</title>
+<programme start="20261129193045 +0800" stop="20261129201845 +0800" channel="7plus.7news_spotlight">
+    <title>Pilots Who Kill</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128203944 +0800" channel="7plus.7news_spotlight">
-    <title>The Devil&apos;s Outback Playground</title>
+<programme start="20261129193045 +0800" stop="20261129202645 +0800" channel="7plus.7news_spotlight">
+    <title>Face To Face With My Children&apos;s Kill</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202744 +0800" channel="7plus.7news_spotlight">
-    <title>The Ozempic Revolution</title>
+<programme start="20261129220228 +0800" stop="20261130040228 +0800" channel="7plus.7news_spotlight">
+    <title>Face To Face With My Children&apos;s Kill</title>
   </programme>
-<programme start="20261128220448 +0800" stop="20261129040448 +0800" channel="7plus.7news_spotlight">
-    <title>The Ozempic Revolution</title>
+<programme start="20261129185517 +0800" stop="20261129194517 +0800" channel="7plus.all_saints">
+    <title>All Saints S5 Episode 11</title>
   </programme>
-<programme start="20261128184121 +0800" stop="20261128193021 +0800" channel="7plus.all_saints">
-    <title>All Saints S4 Episode 25</title>
+<programme start="20261129193045 +0800" stop="20261129202044 +0800" channel="7plus.all_saints">
+    <title>All Saints S5 Episode 12</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202044 +0800" channel="7plus.all_saints">
-    <title>All Saints S4 Episode 26</title>
+<programme start="20261129193045 +0800" stop="20261129202044 +0800" channel="7plus.all_saints">
+    <title>All Saints S5 Episode 13</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128201944 +0800" channel="7plus.all_saints">
-    <title>All Saints S4 Episode 27</title>
+<programme start="20261129212622 +0800" stop="20261130032622 +0800" channel="7plus.all_saints">
+    <title>All Saints S5 Episode 13</title>
   </programme>
-<programme start="20261128211106 +0800" stop="20261129031106 +0800" channel="7plus.all_saints">
-    <title>All Saints S4 Episode 27</title>
+<programme start="20261129190131 +0800" stop="20261129194531 +0800" channel="7plus.winners_and_losers">
+    <title>Winners &amp; Losers S4 Ep13</title>
   </programme>
-<programme start="20261128192427 +0800" stop="20261128201127 +0800" channel="7plus.winners_and_losers">
-    <title>You Can Run S3 Ep9</title>
+<programme start="20261129193045 +0800" stop="20261129201845 +0800" channel="7plus.winners_and_losers">
+    <title>Winners &amp; Losers</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128201344 +0800" channel="7plus.winners_and_losers">
-    <title>How To Hide A Scar S3 Ep10</title>
+<programme start="20261129193045 +0800" stop="20261129201345 +0800" channel="7plus.winners_and_losers">
+    <title>Winners &amp; Losers S4 Ep15</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128201844 +0800" channel="7plus.winners_and_losers">
-    <title>Dirty Little Secrets S3 Ep11</title>
+<programme start="20261129211728 +0800" stop="20261130031728 +0800" channel="7plus.winners_and_losers">
+    <title>Winners &amp; Losers S4 Ep15</title>
   </programme>
-<programme start="20261128214335 +0800" stop="20261129034335 +0800" channel="7plus.winners_and_losers">
-    <title>Dirty Little Secrets S3 Ep11</title>
+<programme start="20261129190102 +0800" stop="20261129210002 +0800" channel="7plus.all_star_cinema">
+    <title>The Clovehitch Killer</title>
   </programme>
-<programme start="20261128180445 +0800" stop="20261128195845 +0800" channel="7plus.all_star_cinema">
-    <title>Perfect Sisters</title>
+<programme start="20261129193045 +0800" stop="20261129210845 +0800" channel="7plus.all_star_cinema">
+    <title>Ocean Deep</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128212244 +0800" channel="7plus.all_star_cinema">
-    <title>A Family Man</title>
+<programme start="20261129193045 +0800" stop="20261129205545 +0800" channel="7plus.all_star_cinema">
+    <title>Darkness Falls</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128212745 +0800" channel="7plus.all_star_cinema">
-    <title>Wakefield</title>
+<programme start="20261130000407 +0800" stop="20261130060407 +0800" channel="7plus.all_star_cinema">
+    <title>Darkness Falls</title>
   </programme>
-<programme start="20261128234806 +0800" stop="20261129054806 +0800" channel="7plus.all_star_cinema">
-    <title>Wakefield</title>
+<programme start="20261129154045 +0800" stop="20261129202745 +0800" channel="7plus.liv_golf_replays">
+    <title>Hong Kong | Round 3</title>
   </programme>
-<programme start="20261128190050 +0800" stop="20261128233650 +0800" channel="7plus.liv_golf_replays">
-    <title>Adelaide | Round 3</title>
+<programme start="20261129193045 +0800" stop="20261130004244 +0800" channel="7plus.liv_golf_replays">
+    <title>Hong Kong | Final Round</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261129011745 +0800" channel="7plus.liv_golf_replays">
-    <title>Adelaide | Final Round</title>
+<programme start="20261129193045 +0800" stop="20261130001145 +0800" channel="7plus.liv_golf_replays">
+    <title>Singapore | Round 1</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261129010344 +0800" channel="7plus.liv_golf_replays">
-    <title>Hong Kong | Round 1</title>
+<programme start="20261130062151 +0800" stop="20261130122151 +0800" channel="7plus.liv_golf_replays">
+    <title>Singapore | Round 1</title>
   </programme>
-<programme start="20261129105802 +0800" stop="20261129165802 +0800" channel="7plus.liv_golf_replays">
-    <title>Hong Kong | Round 1</title>
+<programme start="20261129185312 +0800" stop="20261129194812 +0800" channel="7plus.a_country_practice">
+    <title>S5 E24 - Castles In The Air - Part 2</title>
   </programme>
-<programme start="20261128185213 +0800" stop="20261128194613 +0800" channel="7plus.a_country_practice">
-    <title>S9 E82 - Flashback - Part 2</title>
+<programme start="20261129193045 +0800" stop="20261129202544 +0800" channel="7plus.a_country_practice">
+    <title>S5 E25 - Lost And Found - Part 1</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202445 +0800" channel="7plus.a_country_practice">
-    <title>S9 E83 - Stand By Me - Part 1</title>
+<programme start="20261129193045 +0800" stop="20261129202445 +0800" channel="7plus.a_country_practice">
+    <title>S5 E26 - Lost And Found - Part 2</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128202444 +0800" channel="7plus.a_country_practice">
-    <title>S9 E84 - Stand By Me - Part 2</title>
+<programme start="20261129213825 +0800" stop="20261130033825 +0800" channel="7plus.a_country_practice">
+    <title>S5 E26 - Lost And Found - Part 2</title>
   </programme>
-<programme start="20261128213557 +0800" stop="20261129033557 +0800" channel="7plus.a_country_practice">
-    <title>S9 E84 - Stand By Me - Part 2</title>
-  </programme>
-<programme start="20261128190000 +0800" stop="20261128200000 +0800" channel="7plus.racing_wa">
+<programme start="20261129190000 +0800" stop="20261129200000 +0800" channel="7plus.racing_wa">
     <title>Racing WA</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128203045 +0800" channel="7plus.racing_wa">
+<programme start="20261129193045 +0800" stop="20261129203045 +0800" channel="7plus.racing_wa">
     <title>Racing WA</title>
   </programme>
-<programme start="20261128220000 +0800" stop="20261129040000 +0800" channel="7plus.racing_wa">
+<programme start="20261129220000 +0800" stop="20261130040000 +0800" channel="7plus.racing_wa">
     <title>Racing WA</title>
   </programme>
-<programme start="20261128160049 +0800" stop="20261128200049 +0800" channel="7plus.ausbiz">
+<programme start="20261129160008 +0800" stop="20261129200008 +0800" channel="7plus.ausbiz">
     <title>the weekend</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128212945 +0800" channel="7plus.ausbiz">
+<programme start="20261129193045 +0800" stop="20261129213045 +0800" channel="7plus.ausbiz">
     <title>the weekend</title>
   </programme>
-<programme start="20261128193045 +0800" stop="20261128223045 +0800" channel="7plus.ausbiz">
-    <title>the weekend</title>
+<programme start="20261129193045 +0800" stop="20261129233045 +0800" channel="7plus.ausbiz">
+    <title>after hours</title>
   </programme>
-<programme start="20261129010008 +0800" stop="20261129070008 +0800" channel="7plus.ausbiz">
-    <title>the weekend</title>
+<programme start="20261130020036 +0800" stop="20261130080036 +0800" channel="7plus.ausbiz">
+    <title>after hours</title>
   </programme>
 <programme start="20260418223447 +0800" stop="20260419003300 +0800" channel="9now.channel_9">
     <title>Magic Mike&apos;s Last Dance (2023)</title>
@@ -7409,106 +7412,106 @@
 <programme start="20260419080200 +0800" stop="20260419090200 +0800" channel="9now.9rush">
     <title>Wheeler Dealers</title>
   </programme>
-<programme start="20261128193059 +0800" stop="20261128200059 +0800" channel="9now.bbc_news">
+<programme start="20261129193059 +0800" stop="20261129200059 +0800" channel="9now.bbc_news">
     <title>BBC News</title>
   </programme>
-<programme start="20261128200059 +0800" stop="20261129020059 +0800" channel="9now.bbc_news">
+<programme start="20261129200059 +0800" stop="20261130020059 +0800" channel="9now.bbc_news">
     <title>BBC News Live</title>
   </programme>
-<programme start="20261128193059 +0800" stop="20261128200059 +0800" channel="9now.seinfeld">
+<programme start="20261129193059 +0800" stop="20261129200059 +0800" channel="9now.seinfeld">
     <title>Seinfeld</title>
   </programme>
-<programme start="20261128200059 +0800" stop="20261129020059 +0800" channel="9now.seinfeld">
+<programme start="20261129200059 +0800" stop="20261130020059 +0800" channel="9now.seinfeld">
     <title>Seinfeld Live</title>
   </programme>
-<programme start="20261128193059 +0800" stop="20261128200059 +0800" channel="9now.9crime">
+<programme start="20261129193059 +0800" stop="20261129200059 +0800" channel="9now.9crime">
     <title>Does Murder Sleep?</title>
   </programme>
-<programme start="20261128200059 +0800" stop="20261129020059 +0800" channel="9now.9crime">
+<programme start="20261129200059 +0800" stop="20261130020059 +0800" channel="9now.9crime">
     <title>9Crime Live</title>
   </programme>
-<programme start="20261128193059 +0800" stop="20261128200059 +0800" channel="9now.married_at_first_sight">
+<programme start="20261129193059 +0800" stop="20261129200059 +0800" channel="9now.married_at_first_sight">
     <title>Married At First Sight</title>
   </programme>
-<programme start="20261128200059 +0800" stop="20261129020059 +0800" channel="9now.married_at_first_sight">
+<programme start="20261129200059 +0800" stop="20261130020059 +0800" channel="9now.married_at_first_sight">
     <title>Married At First Sight Live</title>
   </programme>
-<programme start="20261128193059 +0800" stop="20261128200059 +0800" channel="9now.9mystery_paranormal">
+<programme start="20261129193059 +0800" stop="20261129200059 +0800" channel="9now.9mystery_paranormal">
     <title>Portals To Hell</title>
   </programme>
-<programme start="20261128200059 +0800" stop="20261129020059 +0800" channel="9now.9mystery_paranormal">
+<programme start="20261129200059 +0800" stop="20261130020059 +0800" channel="9now.9mystery_paranormal">
     <title>9Mystery&amp;Paranormal Live</title>
   </programme>
-<programme start="20261128193059 +0800" stop="20261128200059 +0800" channel="9now.bbc_top_gear">
+<programme start="20261129193059 +0800" stop="20261129200059 +0800" channel="9now.bbc_top_gear">
     <title>The Getaway Car</title>
   </programme>
-<programme start="20261128200059 +0800" stop="20261129020059 +0800" channel="9now.bbc_top_gear">
+<programme start="20261129200059 +0800" stop="20261130020059 +0800" channel="9now.bbc_top_gear">
     <title>BBC Top Gear Live</title>
   </programme>
-<programme start="20261128193059 +0800" stop="20261128200059 +0800" channel="9now.dance_moms_24_7">
+<programme start="20261129193059 +0800" stop="20261129200059 +0800" channel="9now.dance_moms_24_7">
     <title>Dance Moms</title>
   </programme>
-<programme start="20261128200059 +0800" stop="20261129020059 +0800" channel="9now.dance_moms_24_7">
+<programme start="20261129200059 +0800" stop="20261130020059 +0800" channel="9now.dance_moms_24_7">
     <title>Dance Moms 24/7 Live</title>
   </programme>
-<programme start="20261128193059 +0800" stop="20261128200059 +0800" channel="9now.lmn">
+<programme start="20261129193059 +0800" stop="20261129200059 +0800" channel="9now.lmn">
     <title>Living With My Mother&apos;S Killer</title>
   </programme>
-<programme start="20261128200059 +0800" stop="20261129020059 +0800" channel="9now.lmn">
+<programme start="20261129200059 +0800" stop="20261130020059 +0800" channel="9now.lmn">
     <title>LMN Live</title>
   </programme>
-<programme start="20261128193059 +0800" stop="20261128200059 +0800" channel="9now.real_emergency">
+<programme start="20261129193059 +0800" stop="20261129200059 +0800" channel="9now.real_emergency">
     <title>Paramedics</title>
   </programme>
-<programme start="20261128200059 +0800" stop="20261129020059 +0800" channel="9now.real_emergency">
+<programme start="20261129200059 +0800" stop="20261130020059 +0800" channel="9now.real_emergency">
     <title>Real Emergency Live</title>
   </programme>
-<programme start="20261128193059 +0800" stop="20261128200059 +0800" channel="9now.the_block_24_7">
+<programme start="20261129193059 +0800" stop="20261129200059 +0800" channel="9now.the_block_24_7">
     <title>The Block</title>
   </programme>
-<programme start="20261128200059 +0800" stop="20261129020059 +0800" channel="9now.the_block_24_7">
+<programme start="20261129200059 +0800" stop="20261130020059 +0800" channel="9now.the_block_24_7">
     <title>The Block 24/7 Live</title>
   </programme>
-<programme start="20261128193059 +0800" stop="20261128200059 +0800" channel="9now.h2">
+<programme start="20261129193059 +0800" stop="20261129200059 +0800" channel="9now.h2">
     <title>The Rise And Fall Of Pablo Escobar</title>
   </programme>
-<programme start="20261128200059 +0800" stop="20261129020059 +0800" channel="9now.h2">
+<programme start="20261129200059 +0800" stop="20261130020059 +0800" channel="9now.h2">
     <title>H2 Live</title>
   </programme>
-<programme start="20261128193059 +0800" stop="20261128200059 +0800" channel="9now.60_minutes_australia">
+<programme start="20261129193059 +0800" stop="20261129200059 +0800" channel="9now.60_minutes_australia">
     <title>60 Minutes Australia 24/7</title>
   </programme>
-<programme start="20261128200059 +0800" stop="20261129020059 +0800" channel="9now.60_minutes_australia">
+<programme start="20261129200059 +0800" stop="20261130020059 +0800" channel="9now.60_minutes_australia">
     <title>60 Minutes Australia Live</title>
   </programme>
-<programme start="20261128193059 +0800" stop="20261128200059 +0800" channel="9now.drive">
+<programme start="20261129193059 +0800" stop="20261129200059 +0800" channel="9now.drive">
     <title>Drive Tv</title>
   </programme>
-<programme start="20261128200059 +0800" stop="20261129020059 +0800" channel="9now.drive">
+<programme start="20261129200059 +0800" stop="20261130020059 +0800" channel="9now.drive">
     <title>Drive Live</title>
   </programme>
-<programme start="20261128193059 +0800" stop="20261128200059 +0800" channel="9now.bbc_antiques_roadshow">
+<programme start="20261129193059 +0800" stop="20261129200059 +0800" channel="9now.bbc_antiques_roadshow">
     <title>Antiques Roadshow</title>
   </programme>
-<programme start="20261128200059 +0800" stop="20261129020059 +0800" channel="9now.bbc_antiques_roadshow">
+<programme start="20261129200059 +0800" stop="20261130020059 +0800" channel="9now.bbc_antiques_roadshow">
     <title>BBC Antiques Roadshow Live</title>
   </programme>
-<programme start="20261128193059 +0800" stop="20261128200059 +0800" channel="9now.bbc_comedy">
+<programme start="20261129193059 +0800" stop="20261129200059 +0800" channel="9now.bbc_comedy">
     <title>To the Manor Born</title>
   </programme>
-<programme start="20261128200059 +0800" stop="20261129020059 +0800" channel="9now.bbc_comedy">
+<programme start="20261129200059 +0800" stop="20261130020059 +0800" channel="9now.bbc_comedy">
     <title>BBC Comedy Live</title>
   </programme>
-<programme start="20261128193059 +0800" stop="20261128200059 +0800" channel="9now.bbc_home_garden">
+<programme start="20261129193059 +0800" stop="20261129200059 +0800" channel="9now.bbc_home_garden">
     <title>Builder&apos;s, Sweat and Tears</title>
   </programme>
-<programme start="20261128200059 +0800" stop="20261129020059 +0800" channel="9now.bbc_home_garden">
+<programme start="20261129200059 +0800" stop="20261130020059 +0800" channel="9now.bbc_home_garden">
     <title>BBC Home &amp; Garden Live</title>
   </programme>
-<programme start="20261128193059 +0800" stop="20261128200059 +0800" channel="9now.bbc_food">
+<programme start="20261129193059 +0800" stop="20261129200059 +0800" channel="9now.bbc_food">
     <title>Rachel Allen: All Things Sweet</title>
   </programme>
-<programme start="20261128200059 +0800" stop="20261129020059 +0800" channel="9now.bbc_food">
+<programme start="20261129200059 +0800" stop="20261130020059 +0800" channel="9now.bbc_food">
     <title>BBC Food Live</title>
   </programme>
 </tv>
